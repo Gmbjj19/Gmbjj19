@@ -1,198 +1,194 @@
 <div align="center">
 
-# 👋 Olá, eu sou Gil Márcio
+# ⚡ GIL MÁRCIO
 
-### 🚀 Full Stack Developer | 🤖 AI Builder | 📊 Data Enthusiast
+### 🚀 AI Builder • Full Stack Engineer • Data Enthusiast • SaaS Creator
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=Construindo+Plataformas+Inteligentes;Desenvolvimento+Full+Stack;Inteligência+Artificial+e+Automação;Análise+de+Dados+e+Business+Intelligence;Criando+Soluções+que+Geram+Impacto+Real" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=1000&lines=Building+Intelligent+Platforms;Artificial+Intelligence+Engineer;Full+Stack+Developer;Data+Analytics+and+Business+Intelligence;Creating+the+Future+with+Code+and+AI" />
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=Gmbjj19&label=Profile+Views&color=blueviolet&style=for-the-badge" />
+
+<img src="https://img.shields.io/github/followers/Gmbjj19?style=for-the-badge" />
+
+<img src="https://img.shields.io/github/stars/Gmbjj19?style=for-the-badge" />
 
 </div>
 
 ---
 
-## 💡 Sobre Mim
+# 🌌 DIGITAL IDENTITY
 
-Sou apaixonado por tecnologia, inovação e aprendizado contínuo.
+> Transformando ideias em plataformas inteligentes através da Inteligência Artificial, Engenharia de Software e Análise de Dados.
 
-Atualmente desenvolvo soluções modernas voltadas para:
+Atualmente desenvolvendo soluções modernas focadas em:
 
-- 🤖 Inteligência Artificial
-- 🚀 Desenvolvimento Full Stack
-- 📊 Engenharia e Análise de Dados
-- 🏗️ Arquiteturas Escaláveis
-- 📈 Business Intelligence
-- ⚡ Automação de Processos
+🤖 Inteligência Artificial
 
-Meu objetivo é transformar ideias em plataformas inteligentes capazes de gerar impacto real.
+🚀 Desenvolvimento Full Stack
+
+📊 Engenharia de Dados
+
+🏗️ Arquiteturas Escaláveis
+
+☁️ Cloud Computing
+
+📈 Business Intelligence
+
+⚡ Automação Inteligente
+
+🌍 Produtos SaaS Globais
 
 ---
 
-# 🚀 Projetos em Destaque
+# 🧠 MISSION
 
-## 🏗️ BuildCerto AI
+Construir produtos digitais capazes de aumentar produtividade, gerar conhecimento e transformar a tomada de decisão através da Inteligência Artificial.
 
-Plataforma inteligente para:
+---
 
-- Gestão de Obras
-- Planejamento
-- Orçamentos
-- Controle Financeiro
-- Assistência por IA
+# 🏗️ ECOSSISTEMA DE PRODUTOS
+
+## 🤖 BuildCerto AI
+
+### Construction Intelligence Platform
+
+Plataforma inteligente para gestão de obras, planejamento, orçamentos e acompanhamento operacional.
 
 ### Principais Recursos
 
-✅ Orçamentos Inteligentes
+✅ IA para Orçamentos
 
-✅ Planejamento Automatizado
+✅ Planejamento Inteligente
 
-✅ Dashboard Executivo
+✅ Controle Financeiro
 
 ✅ Gestão de Equipes
 
+✅ Dashboard Executivo
+
 ✅ Relatórios Inteligentes
+
+✅ Assistente Virtual
 
 ---
 
 ## 📚 DevVault
 
-Biblioteca inteligente para desenvolvedores.
+### Developer Knowledge Platform
+
+Biblioteca inteligente para desenvolvedores armazenarem conhecimento técnico.
 
 ### Recursos
 
-- Armazenamento de Projetos
-- Biblioteca de Códigos
-- Snippets Inteligentes
-- Documentação Técnica
-- Histórico de Versões
-- IA para Pesquisa de Conteúdo
+✅ Biblioteca de Projetos
+
+✅ Snippets Inteligentes
+
+✅ DevBooks
+
+✅ Documentações
+
+✅ Histórico de Versões
+
+✅ IA para Pesquisa de Código
+
+✅ Gestão de Estudos
 
 ---
 
 ## 🎓 StudyAI
 
-Plataforma de aprendizado potencializada por IA.
+### AI Learning Platform
+
+Plataforma educacional impulsionada por Inteligência Artificial.
 
 ### Recursos
 
-- Trilhas de Estudos
-- DevBooks
-- Vídeo Aulas
-- Flashcards
-- Simulados
-- IA Tutora
+✅ Trilhas de Aprendizado
+
+✅ DevBooks
+
+✅ IA Tutora
+
+✅ Simulados
+
+✅ Flashcards
+
+✅ Vídeo Aulas
+
+✅ Plano de Estudos Inteligente
 
 ---
 
-# ⚙️ Stack Tecnológica
+# 🛰️ TECHNOLOGY ECOSYSTEM
 
-## Frontend
+## Frontend Engineering
 
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,tailwind,html,css,javascript" />
-
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind,vite" />
 </p>
 
-## Backend
+---
 
-<p align="left">
+## Backend Engineering
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,python,fastapi" />
-
+<p align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,python,fastapi,express" />
 </p>
 
-## Banco de Dados
+---
 
-<p align="left">
+## Database Engineering
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase" />
-
+<p align="center">
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,firebase" />
 </p>
 
-## DevOps
+---
 
-<p align="left">
+## DevOps & Cloud
 
-<img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,git" />
-
+<p align="center">
+<img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,git,linux" />
 </p>
 
-## Inteligência Artificial
+---
 
-<p align="left">
+## Artificial Intelligence
 
+<p align="center">
 <img src="https://skillicons.dev/icons?i=python" />
-
 </p>
+
+### AI Stack
 
 - OpenAI
 - LangChain
-- RAG
+- RAG Systems
 - AI Agents
 - MCP
-- LLM Engineering
+- Prompt Engineering
+- LLM Applications
+- Knowledge Bases
+- Intelligent Automation
 
 ---
 
-# 📊 GitHub Analytics
+# 🧬 TECH DNA
 
-<div align="center">
+```text
+Frontend Engineering      ████████████████████████ 95%
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight"/>
+Backend Engineering       ██████████████████████░ 92%
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight"/>
+Python Development        █████████████████████░░ 90%
 
-</div>
+Artificial Intelligence   ██████████████████████░ 92%
 
----
+Data Analytics            █████████████████████░░ 88%
 
-# 🔥 GitHub Streak
+Software Architecture     ████████████████████░░░ 85%
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight"/>
-
-</div>
-
----
-
-# 🎯 Objetivos 2026
-
-- [ ] Evoluir o BuildCerto AI
-- [ ] Expandir o DevVault
-- [ ] Desenvolver AI Agents Avançados
-- [ ] Criar SaaS Globais
-- [ ] Especialização em Arquitetura de Software
-- [ ] Tornar-me referência em IA aplicada
-
----
-
-# 🌎 Conecte-se Comigo
-
-<p align="left">
-
-<a href="https://github.com/SEU_USUARIO">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/SEU_LINK">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:SEU_EMAIL">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-### 💭 Filosofia
-
-> "Tecnologia não é apenas código. É a capacidade de transformar ideias em soluções que impactam pessoas."
-
-⭐ Obrigado por visitar meu perfil!
-
-</div>
+DevOps                    ██████████████████░░░░░ 80%
